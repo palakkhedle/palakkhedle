@@ -22,8 +22,8 @@ I build enterprise-grade Generative AI applications, RAG pipelines, and agentic 
 
 ### 🚀 Featured Projects
 
-- **Support Agent Assistant** – Coming soon
-- **Enterprise Document Transformation** – Coming soon
+- **Support Agent Assistant** 
+- **Enterprise Document Transformation** 
 
 ### 🤝 Connect With Me
 
