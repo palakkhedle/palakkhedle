@@ -27,6 +27,6 @@ I build enterprise-grade Generative AI applications, RAG pipelines, and agentic 
 
 ### 🤝 Connect With Me
 
-- LinkedIn: ((https://www.linkedin.com/in/palak-khedle-43666a1aa/))
+- LinkedIn: (https://www.linkedin.com/in/palak-khedle-43666a1aa)
 - Email: [palakkhedle@gmail.com](mailto:palakkhedle@gmail.com)
 
