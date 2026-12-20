@@ -46,3 +46,13 @@ I build enterprise-grade Generative AI applications, RAG pipelines, and agentic 
 - LinkedIn: (https://www.linkedin.com/in/palak-khedle-43666a1aa)
 - Email: [palakkhedle@gmail.com](mailto:palakkhedle@gmail.com)
 
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=palakkhedle&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=palakkhedle&layout=compact&theme=tokyonight&hide_border=true)
+
+
