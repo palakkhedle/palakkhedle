@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**palakkhedle/palakkhedle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Palak 👋
 
-Here are some ideas to get you started:
+### Software Engineer | GenAI Developer | AI Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build enterprise-grade Generative AI applications, RAG pipelines, and agentic workflows using Python and Microsoft Azure.
+
+- 💼 Working at Tata Consultancy Services
+- 🤖 Interested in Agentic AI, LLM Applications and Applied AI
+- 🛠️ Building practical GenAI projects and exploring AI engineering
+- 📚 Continuously learning and improving my engineering skills
+
+### 🧰 Technical Skills
+
+**Generative AI:** LLMs, RAG, LangChain, LangGraph, AI Agents, Prompt Engineering
+
+**Programming & Backend:** Python, SQL, FastAPI, REST APIs
+
+**Cloud & AI:** Azure OpenAI, Azure AI Search, Azure AI Foundry, AWS
+
+**DevOps:** Docker, Kubernetes, Jenkins, Git
+
+### 🚀 Featured Projects
+
+- **Support Agent Assistant** – Coming soon
+- **Enterprise Document Transformation** – Coming soon
+
+### 🤝 Connect With Me
+
+- LinkedIn: [Add your LinkedIn URL]((https://www.linkedin.com/in/palak-khedle-43666a1aa/))
+- Email: [palakkhedle@gmail.com](mailto:palakkhedle@gmail.com)
+
