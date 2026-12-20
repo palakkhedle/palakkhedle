@@ -12,13 +12,29 @@ I build enterprise-grade Generative AI applications, RAG pipelines, and agentic 
 
 ### 🧰 Technical Skills
 
-**Generative AI:** LLMs, RAG, LangChain, LangGraph, AI Agents, Prompt Engineering
 
-**Programming & Backend:** Python, SQL, FastAPI, REST APIs
+### 🧰 Tech Stack
 
-**Cloud & AI:** Azure OpenAI, Azure AI Search, Azure AI Foundry, AWS
+**Languages & Backend**
 
-**DevOps:** Docker, Kubernetes, Jenkins, Git
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Generative AI**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
+
+**Cloud & DevOps**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+
 
 ### 🚀 Featured Projects
 
