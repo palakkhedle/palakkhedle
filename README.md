@@ -5,7 +5,7 @@
 
 I build enterprise-grade Generative AI applications, RAG pipelines, and agentic workflows using Python and Microsoft Azure.
 
-- 💼 Working at Tata Consultancy Services
+<!-- - 💼 Working at Tata Consultancy Services -->
 - 🤖 Interested in Agentic AI, LLM Applications and Applied AI
 - 🛠️ Building practical GenAI projects and exploring AI engineering
 - 📚 Continuously learning and improving my engineering skills
@@ -49,7 +49,7 @@ I build enterprise-grade Generative AI applications, RAG pipelines, and agentic 
 
 ---
 
-### 📊 GitHub Statistics
+<!-- ### 📊 GitHub Statistics -->
 <!-- 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=palakkhedle&show_icons=true&theme=tokyonight&hide_border=true)
 
