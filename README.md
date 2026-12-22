@@ -9,9 +9,7 @@ I build enterprise-grade Generative AI applications, RAG pipelines, and agentic 
 - 🤖 Interested in Agentic AI, LLM Applications and Applied AI
 - 🛠️ Building practical GenAI projects and exploring AI engineering
 - 📚 Continuously learning and improving my engineering skills
-
-### 🧰 Technical Skills
-
+  
 
 ### 🧰 Tech Stack
 
